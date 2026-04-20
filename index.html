@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lubricantes Cerón la 23 | Cambio de Aceite Cali</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            color: #2C2C2C;
+            background-color: #FFFFFF;
+            line-height: 1.6;
+        }
+
+        /* ============= TYPOGRAPHY ============= */
+        h1, h2, h3, h4, h5, h6, .title {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+        }
+
+        .hero-title {
+            font-size: 12vw;
+            font-weight: 900;
+            letter-spacing: -0.02em;
+            line-height: 0.95;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+            color: #1B3A5C;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            color: #E67E22;
+        }
+
+        .tagline {
+            font-size: 1.1rem;
+            color: #7F8C8D;
+            margin-top: 0.5rem;
+        }
+
+        /* ============= COLORS & LAYOUT ============= */
+        .nav-bar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(27, 58, 92, 0.97);
+            padding: 1rem 2rem;
+            z-index: 999;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            backdrop-filter: blur(10px);
+        }
+
+        .logo {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: #E67E22;
+            letter-spacing: 0.1em;
+        }
+
+        .nav-cta {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .btn {
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 0.25rem;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.3s ease;
+            font-size: 0.95rem;
+        }
+
+        .btn-primary {
+            background: #25D366;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #1da851;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+        }
+
+        .btn-outline {
+            border: 2px solid white;
+            color: white;
+            background: transparent;
+        }
+
+        .btn-outline:hover {
+            background: white;
+            color: #1B3A5C;
+        }
+
+        .btn-dark {
+            background: #1B3A5C;
+            color: white;
+        }
+
+        .btn-dark:hover {
+            background: #0F2233;
+        }
+
+        /* ============= HERO SECTION ============= */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #1B3A5C 0%, #0F2233 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            padding-top: 60px;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=1200') center/cover;
+            opacity: 0.15;
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 90%;
+        }
+
+        .hero-title {
+            color: #E67E22;
+            margin-bottom: 0;
+            animation: slideDownFade 0.8s ease-out;
+        }
+
+        .hero-subtitle {
+            font-size: 1.3rem;
+            color: #FFFFFF;
+            font-weight: 300;
+            letter-spacing: 0.15em;
+            margin: 1rem 0 2rem 0;
+            animation: slideUpFade 0.8s ease-out 0.2s both;
+        }
+
+        .hero-tagline {
+            font-size: 1.2rem;
+            color: #E67E22;
+            margin-bottom: 2.5rem;
+            animation: slideUpFade 0.8s ease-out 0.4s both;
+        }
+
+        .amber-line {
+            width: 0;
+            height: 3px;
+            background: #E67E22;
+            margin: 2rem auto;
+            animation: expandLine 1s ease-out 0.3s forwards;
+        }
+
+        @keyframes slideDownFade {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideUpFade {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes expandLine {
+            from {
+                width: 0;
+            }
+            to {
+                width: 100px;
+            }
+        }
+
+        .hero-cta {
+            animation: slideUpFade 0.8s ease-out 0.5s both;
+        }
+
+        /* ============= ABOUT SECTION ============= */
+        .about {
+            padding: 5rem 2rem;
+            background: #FFFFFF;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .about-content h2 {
+            margin-bottom: 2rem;
+        }
+
+        .about-content p {
+            font-size: 1.05rem;
+            color: #555;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .about-image {
+            position: relative;
+            border-left: 5px solid #E67E22;
+            padding-left: 2rem;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 0.25rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .stat-card {
+            text-align: center;
+            padding: 2rem;
+            background: #f9f9f9;
+            border-radius: 0.25rem;
+            border-top: 3px solid #E67E22;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 900;
+            color: #E67E22;
+            line-height: 1;
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            color: #1B3A5C;
+            margin-top: 0.5rem;
+            font-weight: 600;
+        }
+
+        /* ============= SERVICES SECTION ============= */
+        .services {
+            padding: 5rem 2rem;
+            background: #1B3A5C;
+            color: white;
+        }
+
+        .services h2 {
+            text-align: center;
+            color: #FFFFFF;
+            margin-bottom: 3rem;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .service-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-left: 4px solid #E67E22;
+            padding: 2rem;
+            border-radius: 0.25rem;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .service-card:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateX(10px);
+            box-shadow: 0 10px 30px rgba(230, 126, 34, 0.2);
+        }
+
+        .service-icon {
+            width: 50px;
+            height: 50px;
+            background: #E67E22;
+            border-radius: 0.25rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1rem;
+            font-size: 1.5rem;
+        }
+
+        .service-card h3 {
+            color: #FFFFFF;
+            margin-bottom: 0.75rem;
+            font-size: 1.3rem;
+        }
+
+        .service-card p {
+            color: #ddd;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* ============= BRAND SYSTEM SECTION ============= */
+        .brand-system {
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, #f5f5f5 0%, #FFFFFF 100%);
+        }
+
+        .brand-system h2 {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .brand-showcase {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .brand-colors, .brand-typography {
+            background: white;
+            padding: 2rem;
+            border-radius: 0.5rem;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .brand-colors h3, .brand-typography h3 {
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+        }
+
+        .color-palette {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .color-swatch {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem;
+            background: #f9f9f9;
+            border-radius: 0.25rem;
+        }
+
+        .swatch {
+            width: 60px;
+            height: 60px;
+            border-radius: 0.25rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .color-info {
+            flex: 1;
+        }
+
+        .color-name {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        .color-code {
+            font-family: 'Courier New', monospace;
+            font-size: 0.85rem;
+            color: #666;
+        }
+
+        .typography-samples {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .type-sample {
+            padding: 1rem;
+            background: #f9f9f9;
+            border-radius: 0.25rem;
+        }
+
+        .type-sample.montserrat {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: #E67E22;
+        }
+
+        .type-sample.opensans {
+            font-family: 'Open Sans', sans-serif;
+            font-size: 1rem;
+            color: #2C2C2C;
+        }
+
+        .type-label {
+            font-size: 0.8rem;
+            color: #999;
+            margin-top: 0.5rem;
+        }
+
+        /* ============= WHY CHOOSE US ============= */
+        .why-us {
+            padding: 5rem 2rem;
+            background: #FFFFFF;
+        }
+
+        .why-us h2 {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .differentiators {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .differentiator {
+            text-align: center;
+            padding: 2rem;
+            border-top: 3px solid #E67E22;
+        }
+
+        .differentiator-value {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2rem;
+            font-weight: 900;
+            color: #E67E22;
+            margin-bottom: 0.5rem;
+        }
+
+        .differentiator-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #1B3A5C;
+            margin-bottom: 1rem;
+        }
+
+        .differentiator-desc {
+            color: #666;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        /* ============= CONTACT SECTION ============= */
+        .contact {
+            padding: 5rem 2rem;
+            background: linear-gradient(135deg, #E67E22 0%, #D45400 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .contact h2 {
+            color: white;
+            font-size: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .contact-info {
+            max-width: 600px;
+            margin: 2rem auto;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .contact-info p {
+            margin-bottom: 1rem;
+        }
+
+        .contact-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-contact-primary {
+            padding: 1rem 2rem;
+            background: #25D366;
+            color: white;
+            border: none;
+            border-radius: 0.25rem;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-contact-primary:hover {
+            background: #1da851;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-contact-secondary {
+            padding: 1rem 2rem;
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+            border-radius: 0.25rem;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .btn-contact-secondary:hover {
+            background: white;
+            color: #E67E22;
+            transform: translateY(-2px);
+        }
+
+        /* ============= FOOTER ============= */
+        footer {
+            background: #1B3A5C;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            font-size: 0.95rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            font-family: 'Montserrat', sans-serif;
+            margin-bottom: 1rem;
+            color: #E67E22;
+        }
+
+        .footer-section a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: #E67E22;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 2rem;
+            color: #999;
+        }
+
+        /* ============= FLOATING WHATSAPP BUTTON ============= */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+            z-index: 998;
+            animation: pulse 2s infinite;
+            transition: transform 0.3s ease;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+
+        .whatsapp-float a {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 1.5rem;
+            color: white;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+            }
+            50% {
+                box-shadow: 0 4px 25px rgba(37, 211, 102, 0.7);
+            }
+        }
+
+        /* ============= ANIMATIONS ============= */
+        .fade-in {
+            opacity: 0;
+        }
+
+        .fade-in.visible {
+            animation: fadeIn 0.6s ease-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ============= RESPONSIVE ============= */
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 8vw;
+            }
+
+            h2 {
+                font-size: 2rem;
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .differentiators {
+                grid-template-columns: 1fr;
+            }
+
+            .brand-showcase {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-bar {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .whatsapp-float {
+                bottom: 1rem;
+                right: 1rem;
+                width: 55px;
+                height: 55px;
+            }
+
+            .contact-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-title {
+                font-size: 6vw;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+                margin-bottom: 1rem;
+            }
+
+            .about, .services, .brand-system, .why-us, .contact {
+                padding: 3rem 1.5rem;
+            }
+
+            .service-card, .stat-card, .differentiator {
+                padding: 1.5rem;
+            }
+
+            .type-sample.montserrat {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="nav-bar">
+        <div class="logo">CERÓN</div>
+        <div class="nav-cta">
+            <a href="https://wa.link/h8ud7n" target="_blank" class="btn btn-primary">
+                <span>💬</span> WhatsApp
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-title">CERÓN</div>
+            <div class="amber-line"></div>
+            <div class="hero-subtitle">LA 23 · LUBRITECA</div>
+            <div class="hero-tagline">40 años cuidando los motores de Cali</div>
+            <div class="hero-cta">
+                <a href="https://wa.link/h8ud7n" target="_blank" class="btn btn-primary" style="font-size: 1.1rem; padding: 1rem 2rem;">
+                    <span>📞</span> CONTACTAR POR WHATSAPP
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2>Más de 40 años de experiencia</h2>
+                    <p>
+                        Lubricantes Cerón la 23 es la referencia en servicios de lubricación en Cali. Durante cuatro décadas, hemos construido nuestra reputación con profesionalismo, honestidad y compromiso con cada cliente.
+                    </p>
+                    <p>
+                        Contamos con tecnología moderna, productos de calidad certificada y un equipo humano dedicado a cuidar los motores de Cali, desde vehículos livianos hasta flotas empresariales.
+                    </p>
+                    <p>
+                        <strong>"Confiamos en cada gota"</strong> — nuestro lema refleja el cuidado que ponemos en cada servicio.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=800" alt="Motor de automóvil">
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card fade-in">
+                    <div class="stat-number" data-target="40">0</div>
+                    <div class="stat-label">+ Años de Experiencia</div>
+                </div>
+                <div class="stat-card fade-in">
+                    <div class="stat-number" data-target="1000">0</div>
+                    <div class="stat-label">+ Clientes Satisfechos</div>
+                </div>
+                <div class="stat-card fade-in">
+                    <div class="stat-number" data-target="100">0</div>
+                    <div class="stat-label">% Garantía de Calidad</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2>Nuestros Servicios</h2>
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-icon">🛢️</div>
+                    <h3>Cambio de Aceite</h3>
+                    <p>Con elevador hidráulico de última generación para todos los tipos de vehículos. Servicio rápido, seguro y profesional.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">🔧</div>
+                    <h3>Filtros</h3>
+                    <p>Filtros de aceite, aire y combustible. Mantenemos stock de las mejores marcas del mercado para tu vehículo.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">🚗</div>
+                    <h3>Lubricantes Vehículos Livianos</h3>
+                    <p>Aceites de calidad premium para carros, SUVs y camionetas. Todas las viscosidades disponibles.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">🚛</div>
+                    <h3>Lubricantes Vehículos Pesados</h3>
+                    <p>Lubricantes especializados para camiones, buses y maquinaria pesada. Cumplimos especificaciones internacionales.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">⚙️</div>
+                    <h3>Accesorios Automotrices</h3>
+                    <p>Encuentra los accesorios y productos complementarios que tu vehículo necesita. Asesoría técnica incluida.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">🏢</div>
+                    <h3>Servicio Empresarial</h3>
+                    <p>Descuentos especiales para flotas y empresas. Mantenimiento programado y atención prioritaria garantizada.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand System Section -->
+    <section class="brand-system">
+        <div class="container">
+            <h2>Tu Nueva Identidad Digital</h2>
+            <p style="text-align: center; color: #666; margin-bottom: 3rem; font-size: 1.05rem;">
+                Propuesta de diseño profesional para Lubricantes Cerón la 23 — Sistema de color, tipografía e identidad visual cohesiva.
+            </p>
+
+            <div class="brand-showcase">
+                <div class="brand-colors">
+                    <h3>Paleta de Colores</h3>
+                    <div class="color-palette">
+                        <div class="color-swatch">
+                            <div class="swatch" style="background: #1B3A5C;"></div>
+                            <div class="color-info">
+                                <div class="color-name">Navy Industrial</div>
+                                <div class="color-code">#1B3A5C</div>
+                            </div>
+                        </div>
+                        <div class="color-swatch">
+                            <div class="swatch" style="background: #E67E22;"></div>
+                            <div class="color-info">
+                                <div class="color-name">Amber Oil</div>
+                                <div class="color-code">#E67E22</div>
+                            </div>
+                        </div>
+                        <div class="color-swatch">
+                            <div class="swatch" style="background: #FFFFFF; border: 1px solid #ddd;"></div>
+                            <div class="color-info">
+                                <div class="color-name">White</div>
+                                <div class="color-code">#FFFFFF</div>
+                            </div>
+                        </div>
+                        <div class="color-swatch">
+                            <div class="swatch" style="background: #2C2C2C;"></div>
+                            <div class="color-info">
+                                <div class="color-name">Carbon Gray</div>
+                                <div class="color-code">#2C2C2C</div>
+                            </div>
+                        </div>
+                        <div class="color-swatch">
+                            <div class="swatch" style="background: #7F8C8D;"></div>
+                            <div class="color-info">
+                                <div class="color-name">Steel Gray</div>
+                                <div class="color-code">#7F8C8D</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="brand-typography">
+                    <h3>Tipografía</h3>
+                    <div class="typography-samples">
+                        <div>
+                            <div class="type-sample montserrat">CERÓN LA 23</div>
+                            <div class="type-label">Montserrat Bold — Títulos e Impacto</div>
+                        </div>
+                        <div>
+                            <div class="type-sample montserrat" style="font-size: 1.2rem; font-weight: 600;">40 Años de Experiencia</div>
+                            <div class="type-label">Montserrat Semi-Bold — Subtítulos</div>
+                        </div>
+                        <div>
+                            <div class="type-sample opensans">Descripción de servicios con tipografía Open Sans para máxima legibilidad en cuerpos de texto.</div>
+                            <div class="type-label">Open Sans Regular — Cuerpo de Texto</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-us">
+        <div class="container">
+            <h2>¿Por qué elegirnos?</h2>
+            <div class="differentiators">
+                <div class="differentiator fade-in">
+                    <div class="differentiator-value">40+</div>
+                    <div class="differentiator-title">Años en el Mercado</div>
+                    <div class="differentiator-desc">Trayectoria probada de confianza y excelencia en servicio automotriz.</div>
+                </div>
+                <div class="differentiator fade-in">
+                    <div class="differentiator-value">100+</div>
+                    <div class="differentiator-title">Marcas de Lubricantes</div>
+                    <div class="differentiator-desc">Asesoría técnica especializada para elegir el producto correcto.</div>
+                </div>
+                <div class="differentiator fade-in">
+                    <div class="differentiator-value">24/7</div>
+                    <div class="differentiator-title">Atención Disponible</div>
+                    <div class="differentiator-desc">Consultas y servicios de emergencia para tu tranquilidad.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <div class="container">
+            <h2>¿Listo para el mejor servicio?</h2>
+            <div class="contact-info">
+                <p>📍 <strong>Ubicación:</strong> Calle 23 #23-21, Santiago de Cali, Colombia</p>
+                <p>📞 <strong>WhatsApp:</strong> wa.link/h8ud7n</p>
+                <p>📱 <strong>Instagram:</strong> @lubricantesceronla23 (515 seguidores)</p>
+            </div>
+            <div class="contact-buttons">
+                <a href="https://wa.link/h8ud7n" target="_blank" class="btn-contact-primary">
+                    <span>💬</span> CHAT POR WHATSAPP
+                </a>
+                <button class="btn-contact-secondary" onclick="openMap()">
+                    📍 CÓMO LLEGAR
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Lubricantes Cerón</h4>
+                <p>40 años cuidando los motores de Cali</p>
+            </div>
+            <div class="footer-section">
+                <h4>Síguenos</h4>
+                <a href="https://instagram.com/lubricantesceronla23" target="_blank">Instagram (@lubricantesceronla23)</a><br>
+                <a href="https://wa.link/h8ud7n" target="_blank">WhatsApp</a>
+            </div>
+            <div class="footer-section">
+                <h4>Ubicación</h4>
+                <p>Calle 23 #23-21<br>Santiago de Cali, Colombia</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Lubricantes Cerón la 23. Todos los derechos reservados. | Diseño Profesional para Web</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.link/h8ud7n" target="_blank" title="Contactar por WhatsApp">💬</a>
+    </div>
+
+    <script>
+        // ============= SCROLL ANIMATIONS =============
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // ============= COUNTER ANIMATION =============
+        function animateCounter(element, target) {
+            const duration = 2000;
+            const start = 0;
+            const increment = target / (duration / 16);
+            let current = 0;
+
+            const updateCounter = () => {
+                current += increment;
+                if (current < target) {
+                    element.textContent = Math.floor(current);
+                    requestAnimationFrame(updateCounter);
+                } else {
+                    element.textContent = target;
+                }
+            };
+
+            updateCounter();
+        }
+
+        // Trigger counter animations when stats section comes into view
+        const statObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const statNumbers = entry.target.querySelectorAll('[data-target]');
+                    statNumbers.forEach(el => {
+                        if (!el.dataset.animated) {
+                            const target = parseInt(el.dataset.target);
+                            animateCounter(el, target);
+                            el.dataset.animated = 'true';
+                        }
+                    });
+                    statObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        document.querySelector('.stats-grid') && statObserver.observe(document.querySelector('.stats-grid'));
+
+        // ============= MAP FUNCTION =============
+        function openMap() {
+            const address = 'Calle 23 #23-21, Santiago de Cali, Colombia';
+            const encodedAddress = encodeURIComponent(address);
+            const mapsUrl = `https://www.google.com/maps/search/${encodedAddress}`;
+            window.open(mapsUrl, '_blank');
+        }
+
+        // ============= SMOOTH SCROLL =============
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // ============= MOBILE MENU =============
+        // Optional: Add mobile menu functionality if needed
+    </script>
+</body>
+</html>
